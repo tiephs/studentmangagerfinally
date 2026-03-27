@@ -1,0 +1,5 @@
+com\example\studentmanager\StudentController.class
+com\example\studentmanager\StudentRepository.class
+com\example\studentmanager\Student.class
+com\example\studentmanager\StudentService.class
+com\example\studentmanager\StudentmanagerApplication.class
